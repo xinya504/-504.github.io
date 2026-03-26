@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✨ 命運羅盤 · 運勢占卜</title>
+  <meta name="description" content="探索你的今日運勢！工作、愛情、財運、學業一次看透。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="stars-bg" id="starsBg"></div>
+    <div class="header-content">
+      <div class="moon-icon">🌙</div>
+      <h1 class="site-title">命運羅盤</h1>
+      <p class="site-subtitle">揭開命運的神秘面紗，探索屬於你的今日運勢</p>
+    </div>
+  </header>
+
+  <!-- ===== Main ===== -->
+  <main class="main-container">
+
+    <!-- Step 1: Category Selection -->
+    <section class="section" id="sectionSelect">
+      <h2 class="section-title">✨ 選擇你的占卜方向</h2>
+      <p class="section-desc">選擇一個你最想了解的領域，讓星辰為你指引。</p>
+
+      <div class="category-grid">
+        <button class="category-btn" data-category="love" id="catLove">
+          <span class="cat-icon">💕</span>
+          <span class="cat-label">愛情</span>
+        </button>
+        <button class="category-btn" data-category="work" id="catWork">
+          <span class="cat-icon">💼</span>
+          <span class="cat-label">工作</span>
+        </button>
+        <button class="category-btn" data-category="study" id="catStudy">
+          <span class="cat-icon">📚</span>
+          <span class="cat-label">學業</span>
+        </button>
+        <button class="category-btn" data-category="money" id="catMoney">
+          <span class="cat-icon">💰</span>
+          <span class="cat-label">財運</span>
+        </button>
+        <button class="category-btn" data-category="overall" id="catOverall">
+          <span class="cat-icon">🌟</span>
+          <span class="cat-label">整體運勢</span>
+        </button>
+      </div>
+
+      <p class="selected-label" id="selectedLabel">尚未選擇類別</p>
+
+      <!-- Crystal Ball -->
+      <div class="crystal-wrap" id="crystalWrap">
+        <canvas id="crystalCanvas" width="200" height="200" title="點擊水晶球開始占卜"></canvas>
+        <p class="crystal-hint" id="crystalHint">👆 選擇類別後點擊水晶球</p>
+      </div>
+
+      <button class="divinate-btn" id="divinateBtn" disabled>
+        <span class="btn-icon">🔮</span> 開始占卜
+      </button>
+    </section>
+
+    <!-- Step 2: Result -->
+    <section class="section hidden" id="sectionResult">
+      <div class="result-card" id="resultCard">
+        <div class="result-header">
+          <span class="result-emoji" id="resultEmoji"></span>
+          <h2 class="result-type" id="resultType"></h2>
+          <span class="result-category-badge" id="resultCategoryBadge"></span>
+        </div>
+
+        <!-- Fortune Bars -->
+        <div class="fortune-bars" id="fortuneBars"></div>
+
+        <!-- Description -->
+        <div class="result-desc-wrap">
+          <p class="result-desc" id="resultDesc"></p>
+        </div>
+
+        <!-- Lucky Items -->
+        <div class="lucky-items" id="luckyItems"></div>
+
+        <!-- Closing Quote -->
+        <blockquote class="result-quote" id="resultQuote"></blockquote>
+      </div>
+
+      <button class="again-btn" id="againBtn">
+        <span class="btn-icon">🔄</span> 再占卜一次
+      </button>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <p>✨ 命運羅盤 · 僅供娛樂，請以輕鬆心情解讀 ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
